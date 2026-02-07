@@ -1,0 +1,24 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "jmillan@kde-espana.org",
+                "Name": "José Millán Soto"
+            },
+            {
+                "Email": "richardson.andrew@gmail.com",
+                "Name": "Andrew Keenan Richardson"
+            }
+        ],
+        "Description": "Move all windows to the next screen with a single shortcut. Plasma 6 port of the original script by José Millán Soto.",
+        "Icon": "preferences-system-windows-script-test",
+        "Id": "switchAllWindowsScreen",
+        "License": "GPL-2.0-or-later",
+        "Name": "Switch screen of all windows (Plasma 6)",
+        "Version": "2.0",
+        "Website": "https://store.kde.org/p/1646285"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}
